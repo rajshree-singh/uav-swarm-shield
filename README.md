@@ -11,7 +11,7 @@ Code, data and trained models for the paper
 | Authors | Rajshree Singh ([ORCID 0000-0002-0635-5115](https://orcid.org/0000-0002-0635-5115)), Pallavi Jain ([ORCID 0000-0003-2126-4446](https://orcid.org/0000-0003-2126-4446)), Ila Naqvi ([ORCID 0000-0002-0887-1906](https://orcid.org/0000-0002-0887-1906)) |
 | Affiliation | Department of Computer Applications, Jaypee Institute of Information Technology, Noida–201309, Uttar Pradesh, India |
 | Contact | Rajshree Singh (corresponding author), rajshree.singh07@gmail.com |
-| Archived copy | Zenodo, DOI: `10.5281/zenodo.XXXXXXX` (replace after the DOI is reserved) |
+| Archived copy | Zenodo, DOI: `10.5281/zenodo.XXXXXXX`|
 | Licence | MIT for code; the result tables and trained models in `results/` are released under the same licence |
 
 ## What the paper does, in one paragraph
