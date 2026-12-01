@@ -1,0 +1,20 @@
+{
+  "upload_type": "software",
+  "title": "uav-swarm-shield: code and data for a provable risk bound for safe activation-deactivation scheduling of k-out-of-n:G UAV swarms",
+  "version": "1.0.0",
+  "publication_date": "2026-12-01",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {"name": "Singh, Rajshree", "affiliation": "Jaypee Institute of Information Technology, Noida, India", "orcid": "0000-0002-0635-5115"},
+    {"name": "Jain, Pallavi", "affiliation": "Jaypee Institute of Information Technology, Noida, India", "orcid": "0000-0003-2126-4446"},
+    {"name": "Naqvi, Ila", "affiliation": "Jaypee Institute of Information Technology, Noida, India", "orcid": "0000-0002-0887-1906"}
+  ],
+  "description": "<p>Simulator, risk-bound check, learning schedulers, exact finite-horizon solver, trained models and all result tables for the paper <em>A provable risk bound for safe activation-deactivation scheduling of k-out-of-n:G UAV swarms with load- and battery-dependent failures</em> (R. Singh, P. Jain, I. Naqvi; submitted to Reliability Engineering &amp; System Safety).</p><p>Before a UAV is deactivated, a Poisson-binomial tail over the worst-case hazards of the UAVs that stay active bounds the probability that the swarm drops below k within a look-ahead window, for every policy and every repair and activation law, under workload- and battery-dependent failure rates. The bound is used as an action mask in a decentralized graph-attention MAPPO scheduler with a PPO-Lagrangian update. The archive also contains a re-implementation of the multi-agent DQN-PPO controller of Saini and Gautam (Advanced Engineering Informatics 77 (2027) 105377) and the exact optimum of a six-UAV swarm. See README.md for the map from files to the tables and figures of the paper.</p>",
+  "keywords": ["k-out-of-n:G system", "activation-deactivation scheduling", "load-dependent failure rate", "probabilistic risk bound", "safe reinforcement learning", "UAV swarm", "multi-agent reinforcement learning", "reliability"],
+  "related_identifiers": [
+    {"identifier": "10.1016/j.ress.2026.112808", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1016/j.aei.2026.105377", "relation": "references", "scheme": "doi"}
+  ],
+  "notes": "Corresponding author: Rajshree Singh, rajshree.singh07@gmail.com. Add the article DOI as 'is supplement to' after acceptance."
+}

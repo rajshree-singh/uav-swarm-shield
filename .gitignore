@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+# unpacked copies of the archives in results/stage4
+results/stage4/models/
+results/stage4/*_episodes.csv
+results/stage4/*_summary.json
+results/stage4/*_curve.csv

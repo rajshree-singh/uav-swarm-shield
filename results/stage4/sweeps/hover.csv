@@ -1,0 +1,25 @@
+sweep,param,value,method,seed,A,violation_rate,rest_windows_with_dip,EG,TP,SR,J,rests
+hover,hover_frac,0.0,all_active,-1,1.0,0.0,0.0,0.902951,2.595925,1.0,1.0,0.0
+hover,hover_frac,0.0,p1_rule,-1,0.9936,0.0064,0.02,0.892203,2.577742,1.0,1.0,3.98
+hover,hover_frac,0.0,greedy_shield,-1,1.0,0.0,0.0,0.891494,2.592663,1.0,1.0,2.0
+hover,hover_frac,0.0,ours (trained at 0.6),0,1.0,0.0,0.0,0.883833,2.594078,1.0,0.99784,2.0
+hover,hover_frac,0.0,ours (trained at 0.6),1,1.0,0.0,0.0,0.886928,2.595529,1.0,0.987865,3.22
+hover,hover_frac,0.0,ours (trained at 0.6),2,1.0,0.0,0.0,0.889006,2.599267,1.0,0.971898,3.26
+hover,hover_frac,0.3,all_active,-1,1.0,0.0,0.0,0.634912,2.593459,1.0,1.0,0.0
+hover,hover_frac,0.3,p1_rule,-1,0.9936,0.0064,0.02,0.665888,2.576916,1.0,1.0,3.98
+hover,hover_frac,0.3,greedy_shield,-1,1.0,0.0,0.0,0.665047,2.593921,1.0,1.0,2.0
+hover,hover_frac,0.3,ours (trained at 0.6),0,1.0,0.0,0.0,0.691312,2.594078,1.0,0.997862,2.0
+hover,hover_frac,0.3,ours (trained at 0.6),1,1.0,0.0,0.0,0.690353,2.596833,1.0,0.987645,3.2
+hover,hover_frac,0.3,ours (trained at 0.6),2,1.0,0.0,0.0,0.68857,2.596216,1.0,0.97193,3.24
+hover,hover_frac,0.6,all_active,-1,1.0,0.0,0.0,0.367817,2.587941,1.0,1.0,0.0
+hover,hover_frac,0.6,p1_rule,-1,0.9936,0.0064,0.02,0.43953,2.576916,1.0,1.0,3.98
+hover,hover_frac,0.6,greedy_shield,-1,1.0,0.0,0.0,0.439451,2.590182,1.0,1.0,2.0
+hover,hover_frac,0.6,ours (trained at 0.6),0,1.0,0.0,0.0,0.499403,2.59034,1.0,0.997886,2.0
+hover,hover_frac,0.6,ours (trained at 0.6),1,1.0,0.0,0.0,0.492534,2.593127,1.0,0.987372,2.8
+hover,hover_frac,0.6,ours (trained at 0.6),2,1.0,0.0,0.0,0.486735,2.59251,1.0,0.971786,2.84
+hover,hover_frac,0.8,all_active,-1,1.0,0.0,0.0,0.189896,2.587126,1.0,1.0,0.0
+hover,hover_frac,0.8,p1_rule,-1,0.9936,0.0064,0.02,0.288899,2.577145,1.0,1.0,3.96
+hover,hover_frac,0.8,greedy_shield,-1,1.0,0.0,0.0,0.288113,2.588677,1.0,1.0,1.94
+hover,hover_frac,0.8,ours (trained at 0.6),0,1.0,0.0,0.0,0.370232,2.588834,1.0,0.997903,1.94
+hover,hover_frac,0.8,ours (trained at 0.6),1,1.0,0.0,0.0,0.358637,2.587621,1.0,0.987209,2.68
+hover,hover_frac,0.8,ours (trained at 0.6),2,1.0,0.0,0.0,0.350557,2.590485,1.0,0.971739,2.74
